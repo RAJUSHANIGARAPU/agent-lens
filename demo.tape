@@ -15,3 +15,4 @@ Type "python examples/07_demo_mock.py"
 Enter
 # examples/07_demo_mock.py measured at 46.0s wall time; Sleep is >= 1.25x that so the verdict is recorded.
 Sleep 60s
+# al-034 throwaway: tape-only change to exercise the drift check
